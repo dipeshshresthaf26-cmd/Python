@@ -1,0 +1,7 @@
+num = int(input("Enter a number"))
+total = 1
+while num > 0:
+    digit = num % 10
+    total = digit * total
+    num = num//10
+print(total)
